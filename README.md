@@ -17,7 +17,7 @@
 
 ## Hosting Options 
    - Download to self-host (Free!)
-   - [Join the Waitlist](https://bit.ly/3ZDijAI) for the cloud-hosted beta (Closed Beta - Public release Coming Soon!)
+   - [Join the Waitlist for Cloud Beta](https://bit.ly/3ZDijAI) (Closed Beta - Public release Coming Soon!)
 
 ## How to Self-Host the AutoGPT Platform
 > [!NOTE]
